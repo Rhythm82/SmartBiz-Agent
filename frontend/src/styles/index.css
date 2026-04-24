@@ -1,0 +1,39 @@
+@import "./liquid.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-duneDark text-white overflow-x-hidden;
+}
+
+/* Glass utility */
+.glass {
+  backdrop-filter: blur(16px);
+  background: rgba(255, 255, 255, 0.105);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Glow accent */
+.glow {
+  box-shadow: 0 0 40px rgba(180, 120, 70, 0.25);
+}
+
+@keyframes floatDots {
+  0% { transform: translate(0, 0); opacity: 0.4; }
+  50% { transform: translate(6px, -6px); opacity: 1; }
+  100% { transform: translate(0, 0); opacity: 0.4; }
+}
+
+.input {
+  @apply w-full px-4 py-3 rounded-xl
+  bg-white/10 text-white
+  border border-white/20
+  focus:outline-none focus:ring-2 focus:ring-sand;
+}
+
+.btn-primary {
+  @apply py-3 rounded-xl font-semibold
+  bg-gradient-to-r from-sand to-terracotta
+  text-black shadow-glow;
+}

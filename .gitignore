@@ -1,0 +1,33 @@
+# dependencies
+node_modules/
+
+# env / secrets
+.env
+.env.*
+!.env.example
+
+# logs
+*.log
+
+# builds
+dist/
+build/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# uploads/temp
+tmp/
+temp/
+uploads/
+
+# Google credentials (do not commit)
+backend/creds/
+backend/creds/*.json
+backend/bharat-biz-agent-486016-b3fed8ef4ef4.json
+backend/*.json
+
+# Backend env (do not commit)
+backend/.env
